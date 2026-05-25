@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bait n Bite | Premium Aquaculture Ventures</title>
+    <!-- Tailwind CSS CDN for Global Accessibility -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        premiumBlack: '#111111',
+                        premiumGray: '#1E1E1E',
+                        lightGray: '#F5F5F7',
+                        accentGray: '#707072'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-white text-premiumBlack antialiased">
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            
+            <!-- Logo Area -->
+            <div class="flex items-center space-x-3">
+                <!-- Classy Minimalist Prawn Logo (SVG) -->
+                <svg class="w-10 h-10 text-premiumBlack" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3C10 1.5 6 2 4 4" />
+                    <path d="M13 4C11 2.5 8 2.5 6 5" />
+                    <path d="M10 6C13 5 18 6 19 9C20 12 17 15 14 16C11 17 8 15 7 13C6.3 11.5 6.5 9 8.5 7.5" />
+                    <path d="M6.5 13.5L4 16L3 15L5 13" />
+                    <path d="M7 14.5L5 17.5L4.2 17L5.8 14.2" />
+                    <path d="M11 16.5L10 18.5" />
+                    <path d="M13 16L12.5 18" />
+                    <path d="M15 15L15 17" />
+                </svg>
+                <div class="flex flex-col">
+                    <span class="text-xl font-bold tracking-widest text-premiumBlack uppercase">Bait n Bite</span>
+                    <span class="text-[10px] tracking-widest text-accentGray uppercase font-medium">Aqua Ventures • AP</span>
+                </div>
+            </div>
+
+            <!-- Navigation Links -->
+            <nav class="hidden md:flex space-x-8 text-sm font-medium tracking-wide text-premiumBlack">
+                <a href="#about" class="hover:text-accentGray transition-colors">Our Story</a>
+                <a href="#produce" class="hover:text-accentGray transition-colors">The Produce</a>
+                <a href="#sustainability" class="hover:text-accentGray transition-colors">Sustainability</a>
+                <a href="#contact" class="hover:text-accentGray transition-colors">Contact</a>
+            </nav>
+            
+            <div>
+                <a href="#contact" class="border border-premiumBlack px-5 py-2.5 text-xs font-semibold tracking-wider uppercase hover:bg-premiumBlack hover:text-white transition-all duration-300">
+                    Inquire
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-premiumBlack text-white h-[85vh] flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute inset-0 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:24px_24px]"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-4xl mx-auto text-center px-6 space-y-6">
+            <p class="text-xs uppercase tracking-[0.3em] text-accentGray font-medium">Bait n Bite Aquaculture</p>
+            <h1 class="text-4xl md:text-6xl font-light tracking-tight leading-tight">
+                Premium Grade Quality.<br><span class="font-semibold text-white">Sustainably Cultured Prawns.</span>
+            </h1>
+            <p class="text-gray-400 max-w-xl mx-auto text-sm md:text-base font-light leading-relaxed">
+                Operating directly out of Andhra Pradesh's fertile coastal belt. We fulfill bulk requirements for plain, fresh, high-yield prawns tailored to your precise size specifications.
+            </p>
+            <div class="pt-4">
+                <a href="#produce" class="bg-white text-premiumBlack px-8 py-3.5 text-xs font-semibold tracking-wider uppercase hover:bg-transparent hover:text-white border border-white transition-all duration-300">
+                    View Available Sizes
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Heritage & Location Section -->
+    <section id="about" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+            <div class="space-y-6">
+                <p class="text-xs uppercase tracking-[0.2em] text-accentGray font-medium">Strategic Infrastructure</p>
+                <h2 class="text-3xl md:text-4xl font-normal tracking-tight text-premiumBlack">The West Godavari Advantage</h2>
+                <p class="text-gray-600 font-light leading-relaxed">
+                    Based in Tanuku, **Bait n Bite** operates fresh, high-grade aquaculture operations optimized for uniform production. Benefiting from local nutrient-dense ecosystems and advanced biosecurity layouts, we supply plain, wholesale-ready prawns harvested carefully to maintain texture, freshness, and structural integrity.
+                </p>
+            </div>
+            <!-- Monochromatic Graphic Visual -->
+            <div class="bg-lightGray h-80 flex flex-col items-center justify-center p-8 border border-gray-200 relative">
+                <svg class="w-24 h-24 text-gray-300 mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                    <path d="M12 3C10 1.5 6 2 4 4" />
+                    <path d="M13 4C11 2.5 8 2.5 6 5" />
+                    <path d="M10 6C13 5 18 6 19 9C20 12 17 15 14 16C11 17 8 15 7 13C6.3 11.5 6.5 9 8.5 7.5" />
+                </svg>
+                <span class="text-xs tracking-widest text-accentGray uppercase mb-1">Tanuku, Andhra Pradesh</span>
+                <span class="text-sm font-light italic text-premiumGray">Strict Yield & Grading Standard</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Produce Section -->
+    <section id="produce" class="py-24 bg-lightGray">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+                <p class="text-xs uppercase tracking-[0.2em] text-accentGray font-medium">Product Catalog</p>
+                <h2 class="text-3xl md:text-4xl font-normal tracking-tight text-premiumBlack">Plain Prawn Selection By Size</h2>
+                <div class="w-12 h-[1px] bg-premiumBlack mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Size 1: Large -->
+                <div class="bg-white border border-gray-100 p-8 flex flex-col justify-between shadow-sm">
+                    <div>
+                        <div class="bg-premiumBlack w-12 h-12 flex items-center justify-center mb-6">
+                            <span class="text-white text-xs font-mono">L</span>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2 tracking-wide">Large Sizes</h3>
+                        <p class="text-xs text-accentGray uppercase tracking-wider mb-4">Premium Bulk Count</p>
+                        <p class="text-gray-600 font-light text-sm leading-relaxed mb-6">
+                            Carefully sorted and uniformly packed larger counts. Ideal for premium commercial processing, hospitality distribution, and export grading requirements.
+                        </p>
+                    </div>
+                    <span class="text-xs font-medium uppercase tracking-wider border-b border-premiumBlack w-max pb-1">Commercial Grade</span>
+                </div>
+
+                <!-- Size 2: Small -->
+                <div class="bg-white border border-gray-100 p-8 flex flex-col justify-between shadow-sm">
+                    <div>
+                        <div class="bg-premiumBlack w-12 h-12 flex items-center justify-center mb-6">
+                            <span class="text-white text-xs font-mono">S</span>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2 tracking-wide">Small Sizes</h3>
+                        <p class="text-xs text-accentGray uppercase tracking-wider mb-4">Standard Trade Count</p>
+                        <p class="text-gray-600 font-light text-sm leading-relaxed mb-6">
+                            High-quality small-count prawns managed across balanced harvest cycles. Sorted cleanly for everyday retail packing, value-add processing, and domestic trade.
+                        </p>
+                    </div>
+                    <span class="text-xs font-medium uppercase tracking-wider border-b border-premiumBlack w-max pb-1">Standard Grade</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Executive Office Details -->
+    <section id="contact" class="py-24 bg-white border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-3 gap-12">
+            
+            <!-- Company Ownership & Contact Column -->
+            <div class="lg:col-span-1 space-y-6 bg-lightGray p-8 border border-gray-200">
+                <div>
+                    <p class="text-xs uppercase tracking-[0.2em] text-accentGray font-medium mb-1">Proprietorship</p>
+                    <h3 class="text-xl font-semibold text-premiumBlack">Mr. Venkata Pavan Kumar Nekkanti</h3>
+                    <p class="text-xs text-gray-500 mt-1 uppercase tracking-wider">Owner, Bait n Bite</p>
+                </div>
+                
+                <hr class="border-gray-300">
+                
+                <div>
+                    <p class="text-xs uppercase tracking-[0.2em] text-accentGray font-medium mb-1">Direct Line</p>
+                    <a href="tel:+919819012266" class="text-base font-semibold text-premiumBlack hover:underline block">
+                        +91 9819012266
+                    </a>
+                </div>
+
+                <hr class="border-gray-300">
+
+                <div>
+                    <p class="text-xs uppercase tracking-[0.2em] text-accentGray font-medium mb-1">Registered Address</p>
+                    <p class="text-sm text-gray-700 leading-relaxed font-light">
+                        B 301, Harischandra Towers, Phase 2,<br>
+                        Near Ramakrishna Mutt, Sajjapuram,<br>
+                        Pyadiparru, Tanuku - 534211,<br>
+                        West Godavari District, Andhra Pradesh.
+                    </p>
+                </div>
+            </div>
+
+            <!-- B2B Digital Inquiry Form -->
+            <div class="lg:col-span-2 space-y-6">
+                <div>
+                    <h3 class="text-2xl font-normal tracking-tight text-premiumBlack">Procurement Inquiry</h3>
+                    <p class="text-gray-500 font-light text-sm mt-1">Submit your specific sizing, volume, and supply chain logistics requirements directly to our corporate desk.</p>
+                </div>
+
+                <form class="space-y-6" action="#" method="POST">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs font-medium uppercase tracking-wider text-accentGray mb-2">Company / Buyer Name</label>
+                            <input type="text" required class="w-full border-b border-gray-300 focus:border-premiumBlack bg-transparent py-2 text-sm outline-none transition-colors">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-medium uppercase tracking-wider text-accentGray mb-2">Contact Number / Email</label>
+                            <input type="text" required class="w-full border-b border-gray-300 focus:border-premiumBlack bg-transparent py-2 text-sm outline-none transition-colors">
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs font-medium uppercase tracking-wider text-accentGray mb-2">Required Sizing</label>
+                            <select class="w-full border-b border-gray-300 focus:border-premiumBlack bg-transparent py-2 text-sm outline-none transition-colors text-gray-600">
+                                <option>Large Count Prawns</option>
+                                <option>Small Count Prawns</option>
+                                <option>Mixed Trade Loads (S & L)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-medium uppercase tracking-wider text-accentGray mb-2">Estimated Volume</label>
+                            <input type="text" placeholder="e.g., in Quintals / Metric Tons" class="w-full border-b border-gray-300 focus:border-premiumBlack bg-transparent py-2 text-sm outline-none transition-colors">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-medium uppercase tracking-wider text-accentGray mb-2">Additional Specifications</label>
+                        <textarea rows="3" required class="w-full border border-gray-200 focus:border-premiumBlack bg-transparent p-3 text-sm outline-none transition-colors resize-none" placeholder="Detail any specific harvesting timelines or logistics preferences..."></textarea>
+                    </div>
+                    <div>
+                        <button type="submit" class="bg-premiumBlack text-white px-8 py-3.5 text-xs font-semibold tracking-wider uppercase hover:bg-black/90 transition-colors w-full md:w-auto">
+                            Submit Trade Inquiry
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Minimalist Footer -->
+    <footer class="bg-premiumBlack text-gray-400 text-xs py-12 border-t border-gray-900">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="text-center md:text-left flex items-center space-x-3">
+                <svg class="w-8 h-8 text-white opacity-80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                    <path d="M12 3C10 1.5 6 2 4 4" />
+                    <path d="M13 4C11 2.5 8 2.5 6 5" />
+                    <path d="M10 6C13 5 18 6 19 9C20 12 17 15 14 16C11 17 8 15 7 13C6.3 11.5 6.5 9 8.5 7.5" />
+                    <path d="M6.5 13.5L4 16L3 15L5 13" />
+                </svg>
+                <div>
+                    <p class="font-bold text-white tracking-widest text-sm uppercase">Bait n Bite</p>
+                    <p class="text-[11px] text-accentGray mt-0.5">Premium Shrimp Culturing • Tanuku, Andhra Pradesh</p>
+                </div>
+            </div>
+            <div class="flex space-x-6 text-accentGray">
+                <span>© 2026 Bait n Bite. All Rights Reserved.</span>
+                <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
